@@ -1,5 +1,5 @@
 {
-  "version": "19.0.0-rc.1",
+  "version": "19.0.0-rc.2",
   "releaseNotes": "**Release notes**\n* On iPhone, reminders and daily messages are no longer lost or cancelled when many notifications are scheduled.\n\n**Builder release notes**\n* Updating an app to this platform needs a new build submitted to the stores; it cannot be delivered as an over-the-air update.\n* After users update the app, daily messages and notification sequences already waiting on their phones are not delivered; reminders and category notifications are set up again when the app is opened.\n\n**Developer notes**\n* The platform now runs on React Native's New Architecture; the legacy architecture is no longer supported.\n* Native libraries without New Architecture support were updated, patched or replaced across the extensions.",
   "builds": {
     "live": {
@@ -7,7 +7,7 @@
     }
   },
   "nativeChanges": {
-    "lastVersion": "19.0.0-rc.1"
+    "lastVersion": "19.0.0-rc.2"
   },
   "dependencies": {
     "shoutem.about": "~10.0.0-rc.0",
@@ -25,7 +25,7 @@
     "shoutem.camera": "~6.3.1",
     "shoutem.carplay": "~2.0.1",
     "shoutem.checklist": "~6.1.1",
-    "shoutem.cms": "~9.0.4-rc.0",
+    "shoutem.cms": "~9.0.4-rc.1",
     "shoutem.deals": "~8.2.1-rc.0",
     "shoutem.events": "~7.0.1-rc.0",
     "shoutem.favorites": "~7.1.0-rc.1",
@@ -39,7 +39,7 @@
     "shoutem.in-app-purchases": "~7.3.1",
     "shoutem.interactive-faq": "~8.1.1",
     "shoutem.layouts": "~8.3.0-rc.10",
-    "shoutem.live-update": "~2.1.4-rc.0",
+    "shoutem.live-update": "~2.1.5-rc.0",
     "shoutem.loyalty": "~9.1.0-rc.1",
     "shoutem.menu": "~6.2.0-rc.1",
     "shoutem.navigation": "~7.7.1-rc.0",

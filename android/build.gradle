@@ -20,6 +20,12 @@ buildscript {
 
 apply from: 'constants.gradle'
 
+// React Native's root project plugin. It makes every library's preBuild run
+// before :app:preBuild, so each library's New Architecture codegen output
+// exists when the app's CMake step looks for it. Without it, a release build of
+// a fresh checkout fails on missing codegen/jni directories.
+apply plugin: "com.facebook.react.rootproject"
+
 allprojects {
     // uncomented by the CLI on windows to shorten file paths
     //<CLI> buildDir = "C:/tmp/${rootProject.name}/${project.name}"
