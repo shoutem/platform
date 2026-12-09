@@ -65,12 +65,12 @@
     "shoutem.rss-news": "~7.0.0-rc.2",
     "shoutem.rss-photos": "~6.1.0-rc.2",
     "shoutem.rss-videos": "~6.1.0-rc.2",
-    "shoutem.rubicon-theme": "~7.1.2-rc.2",
+    "shoutem.rubicon-theme": "~7.1.2-rc.3",
     "shoutem.sendbird": "~7.0.4-rc.3",
     "shoutem.shopify": "~12.0.0-rc.11",
     "shoutem.social": "~16.0.5-rc.1",
     "shoutem.sub-navigation": "~5.1.1-rc.0",
-    "shoutem.theme": "~9.2.0-rc.8",
+    "shoutem.theme": "~9.2.0-rc.9",
     "shoutem.user-profile": "~6.4.0-rc.1",
     "shoutem.video": "~8.1.2-rc.2",
     "shoutem.web-view": "~10.1.5-rc.2",
@@ -85,7 +85,7 @@
     "shoutem.navigation": "~7.7.0-rc.25",
     "shoutem.redux": "~5.0.5-rc.0",
     "shoutem.sub-navigation": "~5.1.1-rc.0",
-    "shoutem.theme": "~9.2.0-rc.8"
+    "shoutem.theme": "~9.2.0-rc.9"
   },
   "archivedDependencies": [
     "shoutem.flurry-analytics",
