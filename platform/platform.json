@@ -38,7 +38,7 @@
     "shoutem.importers": "~1.0.2-rc.0",
     "shoutem.in-app-purchases": "~7.3.2-rc.4",
     "shoutem.interactive-faq": "~8.1.2-rc.0",
-    "shoutem.layouts": "~8.3.0-rc.27",
+    "shoutem.layouts": "~8.3.0-rc.28",
     "shoutem.live-update": "~2.1.5-rc.3",
     "shoutem.loyalty": "~9.1.0-rc.8",
     "shoutem.menu": "~6.2.0-rc.2",
@@ -81,7 +81,7 @@
   "requiredDependencies": {
     "shoutem.application": "~7.7.0-rc.10",
     "shoutem.i18n": "~5.1.0-rc.1",
-    "shoutem.layouts": "~8.3.0-rc.27",
+    "shoutem.layouts": "~8.3.0-rc.28",
     "shoutem.navigation": "~7.7.0-rc.26",
     "shoutem.redux": "~5.0.5-rc.0",
     "shoutem.sub-navigation": "~5.1.1-rc.0",
