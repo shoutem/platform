@@ -1,6 +1,6 @@
 {
   "version": "18.0.8",
-  "releaseNotes": "**Release notes**\n* ✨ Widgets screens can now show Links, Social links and News widgets, and widget texts show in the app language.\n* ✨ The Questionnaire screen now shows its form, so people can fill it in and send their answers from the app.\n* 🐛 Fixes for screens opened over the current screen and for iCal event feeds.\n* 🐛 Includes the fixes from the 18.7 and 18.8 extension updates, such as banner ads, Facebook and Apple sign-in, and app previews.\n\n**Builder release notes**\n* ✨ New Links, Social links and News widgets, a Translate tab on every widget, and Places and News widgets that can show a single category.\n* ✨ The Questionnaire screen can be added to apps again, with a Translate tab for its forms.\n\n**Developer notes**\n* 📦 Updated the extension versions installed with the platform to the latest released ones.",
+  "releaseNotes": "**Release notes**\n* ✨ Widgets screens can now show Links, Social links and News widgets, and widget texts show in the app language.\n* ✨ The Questionnaire screen now shows its form, so people can fill it in and send their answers from the app.\n* 🎨 News articles and the About screen can now be shown without the image at the top.\n* 🐛 Fixes for screens opened over the current screen and for iCal event feeds.\n* 🐛 Includes the fixes from the 18.7 and 18.8 extension updates, such as banner ads, Facebook and Apple sign-in, and app previews.\n\n**Builder release notes**\n* ✨ New Links, Social links and News widgets, a Translate tab on every widget, and Places and News widgets that can show a single category.\n* ✨ The Questionnaire screen can be added to apps again, with a Translate tab for its forms.\n* ✨ News article and About layouts have a new option to hide the image at the top of the screen.\n* 🐛 Fixes on the Layout tab, such as the page jumping to the top when you choose a layout.\n\n**Developer notes**\n* 📦 Updated the extension versions installed with the platform to the latest released ones.",
   "builds": {
     "live": {
       "excludedPackages": []
@@ -10,7 +10,7 @@
     "lastVersion": "18.0.3"
   },
   "dependencies": {
-    "shoutem.about": "~9.4.0",
+    "shoutem.about": "~9.4.1",
     "shoutem.advertising": "~8.1.3",
     "shoutem.affiliate": "~4.0.1",
     "shoutem.age-restriction": "~2.0.2",
@@ -25,7 +25,7 @@
     "shoutem.camera": "~6.3.1",
     "shoutem.carplay": "~2.0.1",
     "shoutem.checklist": "~6.1.1",
-    "shoutem.cms": "~9.1.0",
+    "shoutem.cms": "~9.1.1",
     "shoutem.deals": "~8.1.3",
     "shoutem.events": "~6.2.2",
     "shoutem.favorites": "~7.0.2",
@@ -38,12 +38,12 @@
     "shoutem.importers": "~1.1.0",
     "shoutem.in-app-purchases": "~7.3.1",
     "shoutem.interactive-faq": "~8.1.1",
-    "shoutem.layouts": "~8.1.4",
+    "shoutem.layouts": "~8.1.5",
     "shoutem.live-update": "~2.1.5",
     "shoutem.loyalty": "~9.0.1",
     "shoutem.menu": "~6.1.1",
     "shoutem.navigation": "~7.6.3",
-    "shoutem.news": "~7.4.0",
+    "shoutem.news": "~7.4.1",
     "shoutem.notification-center": "~12.2.3",
     "shoutem.onboarding": "~6.0.1",
     "shoutem.page": "~6.1.2",
@@ -81,7 +81,7 @@
   "requiredDependencies": {
     "shoutem.application": "~7.6.4",
     "shoutem.i18n": "~5.0.3",
-    "shoutem.layouts": "~8.1.4",
+    "shoutem.layouts": "~8.1.5",
     "shoutem.navigation": "~7.6.3",
     "shoutem.redux": "~5.0.4",
     "shoutem.sub-navigation": "~5.1.0",
