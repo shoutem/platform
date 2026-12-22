@@ -26,7 +26,7 @@
     "parse-gitignore": "0.3.1",
     "path": "0.12.7",
     "pify": "3.0.0",
-    "plist": "3.0.5",
+    "plist": "5.0.1",
     "ps-node": "0.1.6",
     "request": "2.88.2",
     "request-promise": "4.2.6",
