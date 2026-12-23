@@ -20,6 +20,7 @@ const getXcodeProjectPath = require('../helpers/get-xcode-project-path');
 const getErrorMessageFromResponse = require('../helpers/get-error-message-from-response');
 const updateAndroidPackageName = require('../helpers/update-android-package-name');
 const rootProjectDir = require('../helpers/get-project-path');
+const isPreviewBuild = require('../helpers/is-preview-build');
 const { projectPath } = require('../helpers');
 
 const binarySettings = {
@@ -369,6 +370,14 @@ class AppBinaryConfigurator {
     // binary isn't present and there are no native splash assets to generate.
     if (this.config.platform === 'web') {
       console.log('Skipping launch screen configuration: web build.');
+      return Promise.resolve();
+    }
+
+    // Previews only ship the JS bundle, and nothing in it uses the launch
+    // screen. (The app icons are different: shoutem.notification-center
+    // requires them.) On iOS this was the slowest step of a preview (~11 s).
+    if (isPreviewBuild(this.config)) {
+      console.log('Skipping launch screen configuration: preview build.');
       return Promise.resolve();
     }
 
